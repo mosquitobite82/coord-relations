@@ -1,0 +1,214 @@
+{
+  "fields": [
+    {
+      "xCoord": 0,
+      "yCoord": 0,
+      "key": "field_001",
+      "height": 26,
+      "width": 52
+    },
+    {
+      "xCoord": 200,
+      "yCoord": 0,
+      "key": "field_002",
+      "height": 40,
+      "width": 40
+    },
+    {
+      "xCoord": 400,
+      "yCoord": 0,
+      "key": "field_003",
+      "height": 31,
+      "width": 14
+    },
+    {
+      "xCoord": 600,
+      "yCoord": 0,
+      "key": "field_004",
+      "height": 20,
+      "width": 19
+    },
+    {
+      "xCoord": 800,
+      "yCoord": 0,
+      "key": "field_005",
+      "height": 22,
+      "width": 18
+    },
+    {
+      "xCoord": 0,
+      "yCoord": 36,
+      "key": "field_006",
+      "height": 21,
+      "width": 33
+    },
+    {
+      "xCoord": 200,
+      "yCoord": 50,
+      "key": "field_007",
+      "height": 51,
+      "width": 51
+    },
+    {
+      "xCoord": 400,
+      "yCoord": 41,
+      "key": "field_008",
+      "height": 51,
+      "width": 40
+    },
+    {
+      "xCoord": 600,
+      "yCoord": 30,
+      "key": "field_009",
+      "height": 46,
+      "width": 16
+    },
+    {
+      "xCoord": 800,
+      "yCoord": 32,
+      "key": "field_010",
+      "height": 27,
+      "width": 57
+    },
+    {
+      "xCoord": 0,
+      "yCoord": 67,
+      "key": "field_011",
+      "height": 22,
+      "width": 14
+    },
+    {
+      "xCoord": 200,
+      "yCoord": 111,
+      "key": "field_012",
+      "height": 16,
+      "width": 49
+    },
+    {
+      "xCoord": 400,
+      "yCoord": 102,
+      "key": "field_013",
+      "height": 12,
+      "width": 34
+    },
+    {
+      "xCoord": 600,
+      "yCoord": 86,
+      "key": "field_014",
+      "height": 36,
+      "width": 22
+    },
+    {
+      "xCoord": 800,
+      "yCoord": 69,
+      "key": "field_015",
+      "height": 57,
+      "width": 51
+    },
+    {
+      "xCoord": 0,
+      "yCoord": 99,
+      "key": "field_016",
+      "height": 24,
+      "width": 27
+    },
+    {
+      "xCoord": 200,
+      "yCoord": 137,
+      "key": "field_017",
+      "height": 53,
+      "width": 22
+    },
+    {
+      "xCoord": 400,
+      "yCoord": 124,
+      "key": "field_018",
+      "height": 40,
+      "width": 57
+    },
+    {
+      "xCoord": 600,
+      "yCoord": 132,
+      "key": "field_019",
+      "height": 20,
+      "width": 45
+    },
+    {
+      "xCoord": 800,
+      "yCoord": 136,
+      "key": "field_020",
+      "height": 45,
+      "width": 27
+    },
+    {
+      "xCoord": 0,
+      "yCoord": 133,
+      "key": "field_021",
+      "height": 38,
+      "width": 22
+    },
+    {
+      "xCoord": 200,
+      "yCoord": 200,
+      "key": "field_022",
+      "height": 52,
+      "width": 25
+    },
+    {
+      "xCoord": 400,
+      "yCoord": 174,
+      "key": "field_023",
+      "height": 58,
+      "width": 14
+    },
+    {
+      "xCoord": 600,
+      "yCoord": 162,
+      "key": "field_024",
+      "height": 10,
+      "width": 31
+    },
+    {
+      "xCoord": 800,
+      "yCoord": 191,
+      "key": "field_025",
+      "height": 17,
+      "width": 50
+    },
+    {
+      "xCoord": 0,
+      "yCoord": 181,
+      "key": "field_026",
+      "height": 18,
+      "width": 55
+    },
+    {
+      "xCoord": 200,
+      "yCoord": 262,
+      "key": "field_027",
+      "height": 22,
+      "width": 47
+    },
+    {
+      "xCoord": 400,
+      "yCoord": 242,
+      "key": "field_028",
+      "height": 11,
+      "width": 26
+    },
+    {
+      "xCoord": 600,
+      "yCoord": 182,
+      "key": "field_029",
+      "height": 57,
+      "width": 23
+    },
+    {
+      "xCoord": 800,
+      "yCoord": 218,
+      "key": "field_030",
+      "height": 41,
+      "width": 27
+    }
+  ]
+}
